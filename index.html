@@ -1,239 +1,239 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IronCore Gym Store</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harmonious | Perfume Store</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h2 class="logo">IRON<span>CORE</span></h2>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#products">Products</a>
-        <a href="#about">About Us</a>
-        <a href="#contact">Contact</a>
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-4 py-3">
+      <div class="container">
+        <p class="navbar-brand fw-bold tracking-wide mb-0">HARMONIOUS</p>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-2">
+            <li class="nav-item">
+              <a class="nav-link active" href="#" data-page="home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" data-page="shop">Perfumes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" data-page="about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" data-page="contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
     </nav>
-</header>
+  </header>
 
-<section id="home" class="hero">
-    <div>
-        <p class="small-title">WELCOME TO IRONCORE</p>
-        <h1>BUILD YOUR<br><span>STRENGTH.</span></h1>
-        <p>Everything you need for your fitness journey.</p>
-        <a href="#products" class="button">Shop Now</a>
+  <main>
+    <!-- PAGE 1: HOME -->
+    <section id="home" class="page-section active-page">
+      <div id="perfumeCarousel" class="carousel slide hero-carousel mx-auto mt-3" data-bs-ride="carousel" data-bs-interval="3000">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=80" class="d-block w-100 slide-img" alt="Foggy pine forest">
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80" class="d-block w-100 slide-img" alt="Mountain valley at sunset">
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=80" class="d-block w-100 slide-img" alt="City street at night">
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" class="d-block w-100 slide-img" alt="Coastline at dusk">
+          </div>
+        </div>
+        <button class="carousel-control-prev slide-btn" type="button" data-bs-target="#perfumeCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next slide-btn" type="button" data-bs-target="#perfumeCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <div class="container my-5 text-center">
+        <h1 class="fw-bold mb-2">Welcome to Harmonious</h1>
+        <p class="text-muted mb-4">Simple store for popular designer and niche perfumes.</p>
+        <button class="btn btn-dark border-2 border-dark fw-bold px-4 py-2" onclick="showPage('shop')">Browse Perfumes</button>
+      </div>
+
+      <div class="container my-5">
+        <h2 class="text-center mb-4">Why Shop With Us</h2>
+        <div class="flex-features">
+          <div class="feature-box">
+            <h5>100% Authentic</h5>
+            <p>Every bottle is sourced directly from trusted distributors.</p>
+          </div>
+          <div class="feature-box">
+            <h5>Designer & Niche</h5>
+            <p>Popular fresh scents and heavy winter icons in one place.</p>
+          </div>
+          <div class="feature-box">
+            <h5>Fast Delivery</h5>
+            <p>Carefully packaged orders shipped right to your door.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: PERFUMES (SHOP) -->
+    <section id="shop" class="page-section">
+      <div class="container my-5">
+        <div class="text-center mb-4">
+          <h1 class="fw-bold">Our Perfume Collection</h1>
+          <p class="text-muted">Filter by category or search for a fragrance.</p>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <div class="row g-3 mb-4 justify-content-center">
+          <div class="col-md-6">
+            <input type="text" id="searchInput" class="form-control" placeholder="Search perfume or brand (e.g. Dior, Sauvage)...">
+          </div>
+          <div class="col-md-4">
+            <select id="categoryFilter" class="form-select">
+              <option value="all">All Categories</option>
+              <option value="Fresh">Fresh & Summer</option>
+              <option value="Sweet">Sweet & Winter</option>
+              <option value="Woody">Woody & Leather</option>
+              <option value="Niche">Niche & Bold</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Simple Scent Guide Table -->
+        <div class="mb-5">
+          <h4 class="mb-3">Fragrance Guide</h4>
+          <div class="table-responsive">
+            <table class="table table-bordered text-center align-middle">
+              <thead class="table-dark">
+                <tr>
+                  <th>Category</th>
+                  <th>Best Season</th>
+                  <th>Typical Notes</th>
+                  <th>Vibe</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Fresh</td>
+                  <td>Spring / Summer</td>
+                  <td>Bergamot, Lemon, Sea Notes</td>
+                  <td>Clean & Energetic</td>
+                </tr>
+                <tr>
+                  <td>Sweet</td>
+                  <td>Fall / Winter</td>
+                  <td>Vanilla, Tonka, Amber, Cinnamon</td>
+                  <td>Warm & Inviting</td>
+                </tr>
+                <tr>
+                  <td>Woody</td>
+                  <td>Fall / All Year</td>
+                  <td>Cedar, Leather, Vetiver, Iris</td>
+                  <td>Classy & Mature</td>
+                </tr>
+                <tr>
+                  <td>Niche</td>
+                  <td>Winter / Night Out</td>
+                  <td>Oud, Incense, Tobacco, Spices</td>
+                  <td>Bold & Long-Lasting</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Perfume Cards Container (Populated by JavaScript) -->
+        <div id="perfumeGrid" class="row g-4"></div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: ABOUT US -->
+    <section id="about" class="page-section">
+      <div class="container my-5">
+        <div class="row align-items-center g-5">
+          <div class="col-md-6">
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=80" alt="Perfume bottles on dark shelf" class="img-fluid rounded border">
+          </div>
+          <div class="col-md-6">
+            <h1 class="fw-bold mb-3">About Harmonious</h1>
+            <p>Harmonious started with a simple idea: finding a great fragrance shouldn't be confusing. Whether you are looking for your first daily scent or adding a niche bottle to your shelf, we bring popular perfumes together in one place.</p>
+            <p>We compare longevity, sillage, and seasonal wearability so every recommendation makes sense for real life.</p>
+            <p class="mt-4">Want to learn more about fragrance notes? Visit
+              <a href="https://www.fragrantica.com" target="_blank" rel="noopener noreferrer" class="text-dark fw-semibold">Fragrantica (External Link)</a>.
+            </p>
+            <button class="btn btn-dark mt-3" onclick="showPage('contact')">Get In Touch</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: CONTACT -->
+    <section id="contact" class="page-section">
+      <div class="container my-5">
+        <div class="row justify-content-center">
+          <div class="col-md-7">
+            <h1 class="fw-bold text-center mb-3">Contact Us</h1>
+            <p class="text-center text-muted mb-4">Have a question about a scent? Send us a message.</p>
+
+            <form id="contactForm" class="p-4 border rounded bg-white" novalidate>
+              <div class="mb-3">
+                <label for="fullName" class="form-label">Full Name</label>
+                <input type="text" id="fullName" class="form-control" placeholder="Your name">
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">Email Address</label>
+                <input type="email" id="email" class="form-control" placeholder="you@example.com">
+              </div>
+
+              <div class="mb-3">
+                <label for="favoriteScent" class="form-label">Favorite Perfume (Optional)</label>
+                <input type="text" id="favoriteScent" class="form-control" placeholder="e.g. Dior Homme Intense">
+              </div>
+
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" class="form-control" rows="4" placeholder="Write your message here..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-dark w-100 py-2">Send Message</button>
+              <div id="formFeedback" class="mt-3 text-center fw-semibold"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container">
+      <p class="mb-1 fw-bold">HARMONIOUS</p>
+      <p class="mb-0 small text-secondary">&copy; 2026 Harmonious Perfume Store. School Web Project.</p>
     </div>
-</section>
+  </footer>
 
-<section id="products" class="section">
-
-    <h1>Our Products</h1>
-    <p class="description">Discover our collection of gym essentials.</p>
-
-    <div class="products">
-
-        <div class="product">
-            <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=500" alt="Protein powder">
-            <h3>Whey Protein</h3>
-            <p>Vanilla Flavour - 1kg</p>
-            <h3 class="price">€29.99</h3>
-        </div>
-
-        <div class="product">
-            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=500" alt="Gym equipment">
-            <h3>Gym Equipment</h3>
-            <p>Training Essentials</p>
-            <h3 class="price">€19.99</h3>
-        </div>
-
-        <div class="product">
-            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500" alt="Gym hoodie">
-            <h3>IronCore Hoodie</h3>
-            <p>Black Gym Hoodie</p>
-            <h3 class="price">€34.99</h3>
-        </div>
-
-        <div class="product">
-            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500" alt="Fitness training">
-            <h3>Resistance Bands</h3>
-            <p>Set of 3 Bands</p>
-            <h3 class="price">€9.99</h3>
-        </div>
-
-    </div>
-
-    <h2 class="table-title">Product Information</h2>
-
-    <table>
-        <tr>
-            <th>Product</th>
-            <th>Category</th>
-            <th>Price</th>
-            <th>Availability</th>
-        </tr>
-
-        <tr>
-            <td>Whey Protein</td>
-            <td>Supplements</td>
-            <td>€29.99</td>
-            <td>In Stock</td>
-        </tr>
-
-        <tr>
-            <td>Gym Equipment</td>
-            <td>Accessories</td>
-            <td>€19.99</td>
-            <td>In Stock</td>
-        </tr>
-
-        <tr>
-            <td>IronCore Hoodie</td>
-            <td>Clothing</td>
-            <td>€34.99</td>
-            <td>In Stock</td>
-        </tr>
-
-        <tr>
-            <td>Resistance Bands</td>
-            <td>Equipment</td>
-            <td>€9.99</td>
-            <td>In Stock</td>
-        </tr>
-    </table>
-
-</section>
-
-<section id="about" class="section about">
-
-    <h1>About Us</h1>
-
-    <img class="about-image"
-    src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1000"
-    alt="Modern gym">
-
-    <h2>Who We Are</h2>
-
-    <p>
-        IronCore is a fitness store created for people who enjoy
-        training, sports and an active lifestyle. Our goal is to
-        provide useful products for everyone interested in fitness.
-    </p>
-
-    <h2>Our Mission</h2>
-
-    <p>
-        Our mission is to make fitness products easy to find and
-        accessible to our customers. We offer different products,
-        including protein powder, gym accessories and sports clothing.
-    </p>
-
-    <h2>What We Believe</h2>
-
-    <p>
-        We believe that fitness is about more than lifting weights.
-        It is about building good habits, staying consistent and
-        working towards personal goals.
-    </p>
-
-    <h2>Why Choose IronCore?</h2>
-
-    <p>
-        We want to provide a simple shopping experience, a variety
-        of products and helpful customer support. Whether you are
-        starting your fitness journey or already have experience,
-        IronCore has something for your routine.
-    </p>
-
-</section>
-
-<section id="contact" class="section contact">
-
-    <h1>Contact Us</h1>
-
-    <p class="description">
-        Have a question? We would be happy to hear from you.
-    </p>
-
-    <div class="contact-info">
-        <p><b>Email:</b> info@ironcore.com</p>
-        <p><b>Location:</b> Pristina, Kosovo</p>
-        <p><b>Working Hours:</b> Monday - Friday, 09:00 - 17:00</p>
-    </div>
-
-    <form action="mailto:info@ironcore.com"
-    method="post" enctype="text/plain">
-
-        <label for="name">Full Name</label>
-        <input type="text" id="name" name="name"
-        placeholder="Enter your full name" required>
-
-        <label for="email">Email Address</label>
-        <input type="email" id="email" name="email"
-        placeholder="Enter your email" required>
-
-        <label for="subject">Subject</label>
-        <input type="text" id="subject" name="subject"
-        placeholder="Enter subject" required>
-
-        <label for="message">Your Message</label>
-        <textarea id="message" name="message"
-        placeholder="Write your message here..." required></textarea>
-
-        <button type="submit" class="button">Send Message</button>
-
-    </form>
-
-</section>
-
-<section class="community">
-
-    <h1>Join the IronCore Community</h1>
-    <p>Discover more, stay motivated and represent the IronCore lifestyle.</p>
-
-    <div class="community-cards">
-
-        <div class="community-card">
-            <a href="https://www.youtube.com/@Gymshark" target="_blank">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png"
-                alt="Fitness YouTube channel">
-            </a>
-
-            <h2>Our YouTube Channel</h2>
-            <p>Check out fitness videos, training inspiration and gym content.</p>
-
-            <a class="button" href="https://www.youtube.com/@Gymshark" target="_blank">
-                Watch on YouTube
-            </a>
-        </div>
-
-        <div class="community-card">
-            <a href="#products">
-                <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600"
-                alt="IronCore gym clothing">
-            </a>
-
-            <h2>IronCore Merch</h2>
-            <p>Discover our gym clothing and represent the IronCore brand.</p>
-
-            <a class="button" href="#products">
-                Explore Merch
-            </a>
-        </div>
-
-    </div>
-
-</section>
-
-
-<footer>
-    <h2>IRON<span>CORE</span></h2>
-    <p>Train Hard. Stay Strong.</p>
-    <p>© 2026 IronCore Gym Store. All Rights Reserved.</p>
-</footer>
-
+  <!-- jQuery & Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="main.js"></script>
 </body>
 </html>

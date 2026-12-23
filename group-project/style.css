@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: ghostwhite;
+  color: black;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.tracking-wide {
+  letter-spacing: 3px;
+}
+
+.page-section {
+  display: none;
+}
+
+.page-section.active-page {
+  display: block;
+}
+
+.hero-carousel {
+  max-width: 900px;
+}
+
+.slide-img {
+  height: 360px;
+  object-fit: cover;
+}
+
+.slide-btn {
+  width: 46px;
+  height: 46px;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: black;
+  border: 2px solid white;
+  opacity: 0.95;
+  margin: 0 10px;
+}
+
+.flex-features {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.feature-box {
+  flex: 1;
+  min-width: 240px;
+  background: white;
+  padding: 25px;
+  border: 1px solid lightgray;
+  border-radius: 6px;
+  text-align: center;
+}
+
+.perfume-card {
+  border: 1px solid lightgray;
+  border-radius: 6px;
+  overflow: hidden;
+  background: white;
+  height: 100%;
+}
+
+.perfume-card img {
+  height: 220px;
+  object-fit: cover;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .slide-img {
+    height: 240px;
+  }
+
+  .flex-features {
+    flex-direction: column;
+  }
+}
